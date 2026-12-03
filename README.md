@@ -64,19 +64,3 @@ public:
 <img src="https://skillicons.dev/icons?i=linux,git,github,visualstudio,vscode&theme=dark" alt="Linux, Git, GitHub, Visual Studio, VS Code" />
 
 </div>
-
----
-
-## `03` / FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/abdoabdalhkalk/discord-quest-completer"><img src="https://img.shields.io/badge/discord--quest--completer-0d1117?style=for-the-badge&logo=github&logoColor=9D7BFF" alt="discord-quest-completer" /></a>
-
-<a href="https://github.com/abdoabdalhkalk/cs2-dumper"><img src="https://img.shields.io/badge/cs2--dumper-0d1117?style=for-the-badge&logo=github&logoColor=9D7BFF" alt="cs2-dumper" /></a>
-
-<a href="https://github.com/abdoabdalhkalk/Dis-Exp"><img src="https://img.shields.io/badge/Dis--Exp-0d1117?style=for-the-badge&logo=github&logoColor=9D7BFF" alt="Dis-Exp" /></a>
-
-<a href="https://github.com/abdoabdalhkalk/Zygisk-Il2CppDumper"><img src="https://img.shields.io/badge/Zygisk--Il2CppDumper-0d1117?style=for-the-badge&logo=github&logoColor=9D7BFF" alt="Zygisk-Il2CppDumper" /></a>
-
-</div>
